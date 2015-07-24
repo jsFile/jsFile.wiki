@@ -1,1 +1,0 @@
-[Installing via Bower](https://github.com/webschik/jDoc/wiki/Installation#installing-via-bower)
