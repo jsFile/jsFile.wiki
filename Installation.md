@@ -17,12 +17,12 @@ $ git clone git://github.com/webschik/jDoc.git
 
 ### Running provided unit tests
 
-1. Clone the jDoc sources from Git
-2. Install dependencies. Just run the next command in jDoc directory: 
+* Clone the jDoc sources from Git
+* Install dependencies. Just run the next command in jDoc directory: 
 ````
 $ npm install
 ````
-3. Run tests task
+* Run tests task:
 ````
 $ grunt tests
 ````
