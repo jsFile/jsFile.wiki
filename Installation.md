@@ -17,7 +17,7 @@ $ git clone git://github.com/webschik/jDoc.git
 
 ### Running provided unit tests
 
-* Clone the jDoc sources from Git
+* Clone jDoc sources via Git
 * Install dependencies. Just run the next command in jDoc directory: 
 ````
 $ npm install
