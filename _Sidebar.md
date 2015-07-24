@@ -5,3 +5,6 @@
   * [[Installing with Git|Installation#installing-with-git]]
   * [[Running provided unit tests|Installation#running-provided-unit-tests]]
   * [[Building from source|Installation#building-from-source]]
+
+**Misc**
+  * [[Similar Projects|Similar Projects]]
