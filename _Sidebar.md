@@ -1,0 +1,7 @@
+**[[Home]]**
+
+**Installation**
+  * [[Installing via Bower|Installation#installing-via-bower]]
+  * [[Installing with Git|Installation#installing-with-git]]
+  * [[Running provided unit tests|Installation#running-provided-unit-tests]]
+  * [[Building from source|Installation#building-from-source]]
