@@ -6,5 +6,7 @@
   * [[Running provided unit tests|Installation#running-provided-unit-tests]]
   * [[Building from source|Installation#building-from-source]]
 
+**Getting started**
+
 **Misc**
   * [[Similar Projects / Used in|Similar Projects]]
