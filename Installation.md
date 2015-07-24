@@ -14,3 +14,15 @@ You can clone the whole repository with Git:
 ````
 $ git clone git://github.com/webschik/jDoc.git
 ````
+
+### Running provided unit tests
+
+1. Clone the jDoc sources from Git
+2. Install dependencies. Just run the next command in jDoc directory: 
+````
+$ npm install
+````
+3. Run tests task
+````
+$ grunt tests
+````
