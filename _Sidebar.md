@@ -7,4 +7,4 @@
   * [[Building from source|Installation#building-from-source]]
 
 **Misc**
-  * [[Similar Projects|Similar Projects]]
+  * [[Similar Projects / Used in|Similar Projects]]
