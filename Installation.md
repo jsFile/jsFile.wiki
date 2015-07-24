@@ -26,3 +26,5 @@ $ npm install
 ````
 $ grunt tests
 ````
+
+### Building from source
