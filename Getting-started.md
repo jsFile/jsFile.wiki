@@ -38,4 +38,4 @@ jDoc.read(file).then(
 
 `error` - [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error) object that contains description of the error in `error.message` property
 
-`jDocument` - object that contains result of jDoc parsing. For more details see [jDoc Document](https://github.com/webschik/jDoc/wiki/Getting-started/document) object
+`jDocument` - object that contains result of jDoc parsing. For more details see [jDoc Document](https://github.com/webschik/jDoc/wiki/Getting-started#document) object
