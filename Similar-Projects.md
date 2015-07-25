@@ -5,3 +5,4 @@
 
 #### Similar projects
 1. [pdf.js by Mozilla](https://mozilla.github.io/pdf.js/)
+2. [PapaParse - CSV parser on JS](http://papaparse.com/)
