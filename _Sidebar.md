@@ -7,6 +7,7 @@
   * [[Building from source|Installation#building-from-source]]
 
 **Getting started**
+  * [[Include jDoc to your project|Getting started#Include jDoc to your project]] 
 
 **Misc**
   * [[Similar Projects / Used in|Similar Projects]]
