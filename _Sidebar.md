@@ -9,6 +9,7 @@
 **Getting started**
   * [[Include jDoc to your project|Getting started#include-jdoc-to-your-project]] 
   * [[API|Getting started#api]] 
+  * [[jDoc Document|Getting started#document]] 
 
 **Misc**
   * [[Similar Projects / Used in|Similar Projects]]
