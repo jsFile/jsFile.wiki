@@ -80,6 +80,15 @@ jDoc.mimeTypes; // [...supported mime-types...]
 ````
 
 ####Document
+In examples I will use `jDocument` variable from success callback of `jDoc.read()` method:
+````js
+jDoc.read(file).then(
+    (jDocument) => {
+        //...your code...
+    }
+);
+````
+
 #####Document.elementPrototype
 Static property. It contains base structure for each element in parsed Document
 ````js
