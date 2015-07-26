@@ -80,3 +80,73 @@ jDoc.mimeTypes; // [...supported mime-types...]
 ````
 
 ####Document
+#####Document.elementPrototype
+Static property. It contains base structure for each element in parsed Document
+````js
+{
+    "children": [],
+    "style": {
+        "position": "relative",
+        "boxSizing": "border-box"
+    },
+    "properties": {
+        "tagName": "DIV",
+        "textContent": ""
+    }
+}
+````
+
+#####html() method
+returns [DocumentFragment](https://developer.mozilla.org/en/docs/Web/API/DocumentFragment) with converted jDocument tree to HTML
+````js 
+jDocument.html();
+````
+
+#####json() method
+returns JavaScript object with parsed document tree
+````js 
+jDocument.json(); // {name: '', language: '', pages: [...]}
+````
+
+#####page() method
+returns parsed page by index
+````js
+jDocument.page(0);
+````
+
+#####language property
+returns main language of parsed document
+````js
+jDocument.language; // String
+````
+
+#####name property
+returns name of parsed document
+````js
+jDocument.name; // String
+````
+
+#####wordsCount property
+returns number of words in parsed document
+````js
+jDocument.wordsCount; // Number
+````
+
+#####length property
+returns number of pages in parsed document
+````js
+jDocument.length; // Number
+````
+
+#####zoom property
+returns zoom value of parsed document
+````js
+jDocument.zoom; // Number
+````
+
+
+#####isEmpty property
+returns `true` or `false` if parsed document has any pages or not
+````js
+jDocument.isEmpty; // Boolean
+````
