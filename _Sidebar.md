@@ -10,6 +10,7 @@
   * [[Include jDoc to your project|Documentation#include-jdoc-to-your-project]] 
   * [[API|Documentation#api]] 
   * [[jDoc Document|Documentation#document]] 
+  * [[Creating custom engines|Documentation#creating-custom-engines]]
 
 **[[Roadmap|Roadmap]]**
 
