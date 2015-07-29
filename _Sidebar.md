@@ -15,4 +15,4 @@
 **[[Roadmap|Roadmap]]**
 
 **Misc**
-  * [[Similar Projects / Used in|Similar Projects]]
+  * [[Similar/Related projects|Similar Projects]]
